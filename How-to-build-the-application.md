@@ -1,1 +1,1 @@
-Compile the code, and upload it to a server.
+Compile the code and upload it to a server.
