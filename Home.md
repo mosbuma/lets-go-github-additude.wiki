@@ -1,2 +1,1 @@
-# Pagina vanwege functionele eis
-
+# [Red team wiki](https://github.com/mosbuma/lets-go-github-additude/wiki/Red-Team-Wiki)
