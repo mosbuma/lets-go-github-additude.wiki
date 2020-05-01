@@ -1,0 +1,1 @@
+At this moment is the application a Spring.boot application which says Hello world!
