@@ -1,3 +1,3 @@
-# Tite
+# Title
 
 Main Page
